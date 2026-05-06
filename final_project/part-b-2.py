@@ -3,6 +3,10 @@
 Goal:
 Route the required power to New York and Yonkers while minimizing total
 distance-weighted transmission (MW * km), using shortest graph paths.
+
+Solution summary:
+Treat supplier-to-target routes by shortest-path distance, then solve a
+minimum-cost transport allocation to decide which cities send each MW amount.
 """
 
 from __future__ import annotations

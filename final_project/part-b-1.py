@@ -3,6 +3,10 @@
 Goal:
 Determine whether the rest of the grid can theoretically cover shortages
 in New York City and Yonkers using only city-level supply and demand totals.
+
+Solution summary:
+Compute each city's net power (generation minus demand), sum NYC+Yonkers
+deficits, and compare that total against all non-deficit city surpluses.
 """
 
 from __future__ import annotations

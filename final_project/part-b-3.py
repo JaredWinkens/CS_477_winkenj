@@ -3,6 +3,10 @@
 Objective:
 Satisfy the total NYC + Yonkers deficit while minimizing transmission cost,
 where edge cost is flow_MW * distance_km and each line respects capacity_MW.
+
+Solution summary:
+Build a capacity-constrained flow network and run min-cost max-flow so power
+is routed to meet NYC/Yonkers demand at minimum total MW*km cost.
 """
 
 from __future__ import annotations

@@ -3,6 +3,10 @@
 Goal:
 Ignore generation/demand values and find, for every city, the maximum flow that
 can be pushed to New York using undirected line capacities.
+
+Solution summary:
+For each city as source, run a custom Edmonds-Karp max-flow computation to
+New York and keep the city that yields the highest achievable MW flow.
 """
 
 from __future__ import annotations

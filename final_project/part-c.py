@@ -3,6 +3,10 @@
 Goal:
 Check whether all city deficits can be satisfied through the existing undirected
 transmission network while respecting line capacities.
+
+Solution summary:
+Connect surplus cities to a super-source and deficit cities to a super-sink,
+run custom max-flow, and verify if total transferred power equals total deficit.
 """
 
 from __future__ import annotations

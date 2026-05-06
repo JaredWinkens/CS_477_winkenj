@@ -1,11 +1,13 @@
-'''
-(a) GPS: Shortest Driving Path
+'''(a) GPS: Shortest Driving Path
 
-The Goal: Find the shortest driving distance from your starting point (Utica) to five specific destinations: Jamestown, NYC, Elmira, Rochester, and Niagara Falls.
+The Goal: 
+Find the shortest driving distance from your starting point (Utica) 
+to five specific destinations: Jamestown, NYC, Elmira, Rochester, 
+and Niagara Falls.
 
-How to interpret the data: Treat the network as an undirected graph (because cars can drive both ways between cities). Use distance_km as the weight of the edges.
-
-The Algorithm: You should use Dijkstra’s Algorithm to find the shortest path from a single source (Utica) to those specific target nodes.
+Solution summary:
+Build an undirected weighted graph from the CSV and run Dijkstra's algorithm
+from Utica to each target city, then report the shortest path and distance.
 '''
 
 import networkx as nx
