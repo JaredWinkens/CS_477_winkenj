@@ -1,0 +1,153 @@
+NY Power Grid Project Report
+================================================================================
+Generated at: 2026-05-03 21:54:07
+
+Execution Summary
+--------------------------------------------------------------------------------
+Part A     | part-a.py      | SUCCESS | return code 0
+Part B-1   | part-b-1.py    | SUCCESS | return code 0
+Part B-2   | part-b-2.py    | SUCCESS | return code 0
+Part B-3   | part-b-3.py    | SUCCESS | return code 0
+Part B-4   | part-b-4.py    | SUCCESS | return code 0
+Part C     | part-c.py      | SUCCESS | return code 0
+
+Detailed Outputs
+--------------------------------------------------------------------------------
+
+[Part A] part-a.py
+Status: SUCCESS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+STDOUT:
+Shortest path from Utica to Jamestown: Utica -> Syracuse -> Buffalo -> Jamestown (Distance: 440.0 km)
+Shortest path from Utica to New York: Utica -> Albany -> New York (Distance: 390.0 km)
+Shortest path from Utica to Elmira: Utica -> Syracuse -> Binghamton -> Elmira (Distance: 260.0 km)
+Shortest path from Utica to Rochester: Utica -> Syracuse -> Buffalo -> Rochester (Distance: 450.0 km)
+Shortest path from Utica to Niagara Falls: Utica -> Syracuse -> Buffalo -> Niagara Falls (Distance: 360.0 km)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+[Part B-1] part-b-1.py
+Status: SUCCESS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+STDOUT:
+(b-1) Powering NYC & Yonkers: Feasibility Check
+----------------------------------------------------
+New York net power: -2000 MW
+Yonkers net power: -200 MW
+Total NYC + Yonkers deficit: 2200 MW
+Total surplus from self-sufficient cities: 5050 MW
+Feasible: YES (surplus exceeds deficit by 2850 MW)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+[Part B-2] part-b-2.py
+Status: SUCCESS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+STDOUT:
+(b-2) Powering NYC & Yonkers: Shortest Distance Supply
+------------------------------------------------------------
+Deficits:
+  New York: 2000 MW
+  Yonkers: 200 MW
+
+Chosen supply routes (sorted by shortest distance):
+  Albany -> New York: 300 MW, distance 240.0 km, path: Albany -> New York
+  Troy -> New York: 200 MW, distance 250.0 km, path: Troy -> Albany -> New York
+  Schenectady -> New York: 200 MW, distance 265.0 km, path: Schenectady -> Albany -> New York
+  Saratoga Springs -> New York: 150 MW, distance 290.0 km, path: Saratoga Springs -> Albany -> New York
+  Utica -> New York: 200 MW, distance 390.0 km, path: Utica -> Albany -> New York
+  Rome -> New York: 150 MW, distance 415.0 km, path: Rome -> Utica -> Albany -> New York
+  Syracuse -> New York: 300 MW, distance 460.0 km, path: Syracuse -> Albany -> New York
+  Binghamton -> Yonkers: 200 MW, distance 490.0 km, path: Binghamton -> Albany -> New York -> Yonkers
+  Elmira -> New York: 150 MW, distance 520.0 km, path: Elmira -> Binghamton -> Albany -> New York
+  Watertown -> New York: 300 MW, distance 530.0 km, path: Watertown -> Utica -> Albany -> New York
+  Rochester -> New York: 50 MW, distance 540.0 km, path: Rochester -> New York
+
+Summary:
+  Total delivered: 2200 MW
+  Total required: 2200 MW
+  Total distance work (MW*km): 858750.0
+  Supplier cities available: 15
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+[Part B-3] part-b-3.py
+Status: SUCCESS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+STDOUT:
+(b-3) Powering NYC & Yonkers: Cheapest Supply (Distance x Amount)
+----------------------------------------------------------------------
+Target deficits:
+  New York: need 2000 MW, delivered 2000 MW
+  Yonkers: need 200 MW, delivered 200 MW
+
+Supplier contributions:
+  Albany: 300 MW
+  Syracuse: 300 MW
+  Binghamton: 200 MW
+  Rochester: 200 MW
+  Schenectady: 200 MW
+  Troy: 200 MW
+  Utica: 200 MW
+  Elmira: 150 MW
+  Rome: 150 MW
+  Saratoga Springs: 150 MW
+  Watertown: 150 MW
+
+Total cost (sum of MW * km across line flows):
+  860250 MW*km
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+[Part B-4] part-b-4.py
+Status: SUCCESS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+STDOUT:
+(b-4) Absolute Maximum Power to NYC
+---------------------------------------------
+Max flow from each city to New York (MW):
+  Buffalo: 6200 MW
+  Albany: 5600 MW
+  Syracuse: 5600 MW
+  Rochester: 5500 MW
+  Yonkers: 4200 MW
+  Utica: 3400 MW
+  Binghamton: 3200 MW
+  White Plains: 2700 MW
+  Niagara Falls: 2000 MW
+  Ithaca: 1900 MW
+  Watertown: 1500 MW
+  Schenectady: 900 MW
+  Troy: 800 MW
+  Jamestown: 700 MW
+  Saratoga Springs: 700 MW
+  Elmira: 600 MW
+  Rome: 600 MW
+
+Best source city:
+  Buffalo with maximum flow 6200 MW to New York
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+[Part C] part-c.py
+Status: SUCCESS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+STDOUT:
+(c) Global Grid Stability
+----------------------------------------
+Total surplus in grid: 5050 MW
+Total deficit in grid: 2400 MW
+Max transferable to deficit cities: 2400 MW
+Surplus cities: 15
+Deficit cities: 3
+
+Cities actively supplying power:
+  Buffalo: 400 MW
+  Albany: 300 MW
+  Rochester: 300 MW
+  Syracuse: 300 MW
+  Binghamton: 200 MW
+  Schenectady: 200 MW
+  Troy: 200 MW
+  Utica: 200 MW
+  Niagara Falls: 150 MW
+  Saratoga Springs: 150 MW
+
+Stability verdict:
+  YES - the current infrastructure can satisfy all deficits (no blackouts).
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
